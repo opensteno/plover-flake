@@ -535,9 +535,9 @@
   },
   {
     "name": "plover-stenograph",
-    "filename": "plover_stenograph-2.1.1.tar.gz",
-    "version": "2.1.1",
-    "sha256": "6eab8588cbd85384818fe35dbfe8f5ae4abccda9484a2f7daee944c10e55c4b6"
+    "filename": "plover_stenograph-2.2.0.tar.gz",
+    "version": "2.2.0",
+    "sha256": "21faa3bc93141cceddf231765315230ae7323c9ab0ebf32ecd4f77aa1d533781"
   },
   {
     "name": "plover-stenohid-test",
