@@ -35,11 +35,11 @@
     "plover": {
       "flake": false,
       "locked": {
-        "lastModified": 1794674999,
-        "narHash": "sha256-IeJF3XCp+Qjmy4Hr46Fc23jsWYfzPFbntls2iEkj37Y=",
+        "lastModified": 1796884565,
+        "narHash": "sha256-GTw+NnWemi/KfWtbjtcGOd/pQNpmFoEUd5ZlKmzoOYA=",
         "owner": "openstenoproject",
         "repo": "plover",
-        "rev": "b3da5b037ecc9ea7abe9b8ef46a6bd2281180165",
+        "rev": "1ee9071e38efe2708051e156d6dd56ca527e1fe3",
         "type": "github"
       },
       "original": {
