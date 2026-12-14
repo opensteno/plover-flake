@@ -619,9 +619,9 @@
   },
   {
     "name": "plover-vipe",
-    "filename": "plover_vipe-1.2.5.tar.gz",
-    "version": "1.2.5",
-    "sha256": "2ad11fa91c4b2c7f4801b1df6acc933f1b65e2d323db2fa0350e3a97798a2ca9"
+    "filename": "plover_vipe-1.2.6.tar.gz",
+    "version": "1.2.6",
+    "sha256": "510604465430766e64e657836f516bdda9f39a1391495ccbc5967348312e6ac7"
   },
   {
     "name": "plover-vlc-commands",
