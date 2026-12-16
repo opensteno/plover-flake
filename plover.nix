@@ -72,6 +72,8 @@ let
       version = "44.0";
       hash = "sha256-hxIDTqu/poBcrPFAK07rKnMCj3LRFm1vXLf5wEfF0eE=";
     };
+    # nixpkgs' `postPatch` edits a comrak test that readme-renderer-44 no longer have
+    postPatch = "";
     # Tests fail against nixpkgs' cmarkgfm and Python 3.14
     doCheck = false;
   };
