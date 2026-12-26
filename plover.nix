@@ -44,7 +44,7 @@ let
   pkg-resources = buildPythonPackage {
     pname = "pkg-resources";
     version = "80.9.0";
-    format = "other";
+    pyproject = false;
     src = fetchPypi {
       pname = "setuptools";
       version = "80.9.0";
